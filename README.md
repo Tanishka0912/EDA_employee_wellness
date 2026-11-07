@@ -4,7 +4,7 @@ Exploratory Data Analysis on a Mental Health in Tech survey dataset from **XYZ T
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Mental health remains an under-discussed issue in the tech industry, even though it directly affects productivity, retention, and workplace culture. This project uses a real-world survey dataset to understand **who is struggling, why treatment-seeking varies across groups, and what employers can do about it**.
 
@@ -25,7 +25,7 @@ The dataset captures employee responses about mental health, workplace policies,
 
 The cleaning phase alone surfaces a few useful lessons for anyone doing survey data work — things like hidden `SettingWithCopyWarning` traps, columns silently not being dropped because `.drop()` wasn't reassigned, and disguised missing data (e.g. numeric-looking columns that were actually parsed as dates). These are called out inline in the notebook as "hidden data-quality traps" so the fixes are easy to follow and reuse in other survey-cleaning projects.
 
-## 📂 Dataset
+##  Dataset
 
 - **File:** `employee_wellness_dataset.csv`
 - **Rows (after cleaning):** 1,047
@@ -35,7 +35,7 @@ Key fields include `Age`, `Gender`, `self_employed`, `family_history`, `treatmen
 
 Columns dropped during cleaning: `comments` (87% missing), `state` (mostly non-US respondents), `Timestamp` (not relevant to analysis).
 
-## 🧹 Data Cleaning Steps
+##  Data Cleaning Steps
 
 1. **Removed exact duplicate rows** across the full dataset.
 2. **Dropped `comments`, `state`, `Timestamp`** — too sparse or irrelevant.
@@ -49,7 +49,7 @@ Columns dropped during cleaning: `comments` (87% missing), `state` (mostly non-U
 10. **`care_options`, `wellness_program`, `seek_help`, `anonymity`** — missing values filled with mode.
 11. **`leave`, `mental_health_consequence`, `phys_health_consequence`, `coworkers`, `supervisor`, `mental_health_interview`, `phys_health_interview`, `mental_vs_physical`, `obs_consequence`** — missing values filled with mode (or `"Don't know"` for `leave`).
 
-## 📊 EDA — Key Charts
+##  EDA — Key Charts
 
 1. **Overall Treatment Need** (Pie chart, univariate) — What share of employees need mental health treatment?
 2. **Employer Benefits vs Treatment-Seeking** (Countplot, bivariate) — Does knowing about mental health benefits drive more treatment-seeking?
@@ -57,7 +57,7 @@ Columns dropped during cleaning: `comments` (87% missing), `state` (mostly non-U
 4. **Work Interference vs Treatment, by Gender** (Countplot with hue, multivariate) — How does work interference vary by gender?
 5. **Correlation Heatmap** (multivariate) — Relationships between age, treatment, family history, and workplace factors.
 
-## 🔑 Key Findings
+##  Key Findings
 
 - **48.8%** of employees (511 of 1,047) reported needing mental health treatment.
 - Employees **with a family history** of mental illness sought treatment at a much higher rate (**73.0%**) than those without (**33.6%**).
@@ -65,19 +65,19 @@ Columns dropped during cleaning: `comments` (87% missing), `state` (mostly non-U
 - Awareness of employer-provided mental health benefits correlates with higher treatment-seeking, but many employees simply **don't know** what their employer offers — pointing to a communication gap rather than a policy gap.
 - Correlation ≠ causation: family history correlates with treatment (0.38), but this doesn't prove causation.
 
-## 🎯 Recommendations
+##  Recommendations
 
 - Improve internal communication of existing mental health benefits and policies.
 - Provide confidential, accessible support channels.
 - Encourage regular mental health check-ins, especially for employees reporting work interference.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - pandas, numpy
 - matplotlib, seaborn, plotly
 
-## 🚀 Getting Started
+##  Getting Started
 
 ```bash
 git clone <repo-url>
@@ -88,7 +88,7 @@ jupyter notebook EDA_project.ipynb
 
 Make sure `employee_wellness_dataset.csv` is in the same directory as the notebook before running.
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 .
