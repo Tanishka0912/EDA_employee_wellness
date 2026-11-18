@@ -1,4 +1,4 @@
-# Employee Wellness Dataset - Exploratory Data Analysis (EDA)
+# Employee Wellness Dataset - Exploratory Data Analysis 
 
 Exploratory Data Analysis on a Mental Health in Tech survey dataset from **XYZ Technical Solutions**. The project cleans a raw, messy survey export and then tells a data story about mental health treatment patterns in the tech workplace through univariate, bivariate, and multivariate visualizations.
 
